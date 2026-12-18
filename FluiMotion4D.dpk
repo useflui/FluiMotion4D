@@ -1,0 +1,44 @@
+package FluiMotion4D;
+
+{$R *.res}
+{$IFDEF IMPLICITBUILDING This IFDEF should not be used by users}
+{$ALIGN 8}
+{$ASSERTIONS ON}
+{$BOOLEVAL OFF}
+{$DEBUGINFO OFF}
+{$EXTENDEDSYNTAX ON}
+{$IMPORTEDDATA ON}
+{$IOCHECKS ON}
+{$LOCALSYMBOLS ON}
+{$LONGSTRINGS ON}
+{$OPENSTRINGS ON}
+{$OPTIMIZATION OFF}
+{$OVERFLOWCHECKS ON}
+{$RANGECHECKS ON}
+{$REFERENCEINFO ON}
+{$SAFEDIVIDE OFF}
+{$STACKFRAMES ON}
+{$TYPEDADDRESS OFF}
+{$VARSTRINGCHECKS ON}
+{$WRITEABLECONST OFF}
+{$MINENUMSIZE 1}
+{$IMAGEBASE $400000}
+{$DEFINE DEBUG}
+{$ENDIF IMPLICITBUILDING}
+{$DESCRIPTION 'FluiMotion4D - Declarative Motion, Spring Physics & BorderBeam for Delphi VCL'}
+{$IMPLICITBUILD ON}
+
+requires
+  rtl,
+  vcl,
+  vclimg;
+
+contains
+  FluiMotion.Types in 'src\FluiMotion.Types.pas',
+  FluiMotion.GDI in 'src\FluiMotion.GDI.pas',
+  FluiMotion.Engine in 'src\FluiMotion.Engine.pas',
+  FluiMotion.Builder in 'src\FluiMotion.Builder.pas',
+  FluiMotion.Helper in 'src\FluiMotion.Helper.pas',
+  FluiMotion4D in 'src\FluiMotion4D.pas';
+
+end.
