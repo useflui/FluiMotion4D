@@ -46,7 +46,9 @@ object FormDemo: TFormDemo
     Align = alRight
     BevelOuter = bvNone
     Color = 16316664
+    DoubleBuffered = True
     ParentBackground = False
+    ParentDoubleBuffered = False
     TabOrder = 0
     object pnlHeroCard: TPanel
       Left = 18
@@ -55,7 +57,9 @@ object FormDemo: TFormDemo
       Height = 250
       BevelOuter = bvNone
       Color = 723209
+      DoubleBuffered = True
       ParentBackground = False
+      ParentDoubleBuffered = False
       TabOrder = 0
       object lbHeroTitle: TLabel
         Left = 18
@@ -83,6 +87,114 @@ object FormDemo: TFormDemo
         Font.Style = []
         ParentFont = False
       end
+      object pnlHeroNeon: TPanel
+        Tag = 0
+        Left = 16
+        Top = 56
+        Width = 260
+        Height = 126
+        BevelOuter = bvNone
+        Color = 723209
+        DoubleBuffered = True
+        ParentBackground = False
+        ParentDoubleBuffered = False
+        TabOrder = 0
+        object pbHeroNeon: TPaintBox
+          Tag = 0
+          Left = 0
+          Top = 0
+          Width = 260
+          Height = 126
+          Align = alClient
+          Cursor = crHandPoint
+          OnMouseDown = CardPaintBoxMouseDown
+          OnMouseEnter = CardPaintBoxMouseEnter
+          OnMouseLeave = CardPaintBoxMouseLeave
+          OnMouseMove = CardPaintBoxMouseMove
+          OnPaint = CardPaintBoxPaint
+        end
+      end
+      object pnlHeroSpot: TPanel
+        Tag = 1
+        Left = 288
+        Top = 56
+        Width = 260
+        Height = 126
+        BevelOuter = bvNone
+        Color = 723209
+        DoubleBuffered = True
+        ParentBackground = False
+        ParentDoubleBuffered = False
+        TabOrder = 1
+        object pbHeroSpot: TPaintBox
+          Tag = 1
+          Left = 0
+          Top = 0
+          Width = 260
+          Height = 126
+          Align = alClient
+          Cursor = crHandPoint
+          OnMouseDown = CardPaintBoxMouseDown
+          OnMouseEnter = CardPaintBoxMouseEnter
+          OnMouseLeave = CardPaintBoxMouseLeave
+          OnMouseMove = CardPaintBoxMouseMove
+          OnPaint = CardPaintBoxPaint
+        end
+      end
+      object pnlHeroBtnRipple: TPanel
+        Tag = 2
+        Left = 16
+        Top = 190
+        Width = 260
+        Height = 48
+        BevelOuter = bvNone
+        Color = 723209
+        DoubleBuffered = True
+        ParentBackground = False
+        ParentDoubleBuffered = False
+        TabOrder = 2
+        object pbHeroBtnRipple: TPaintBox
+          Tag = 2
+          Left = 0
+          Top = 0
+          Width = 260
+          Height = 48
+          Align = alClient
+          Cursor = crHandPoint
+          OnMouseDown = CardPaintBoxMouseDown
+          OnMouseEnter = CardPaintBoxMouseEnter
+          OnMouseLeave = CardPaintBoxMouseLeave
+          OnMouseMove = CardPaintBoxMouseMove
+          OnPaint = CardPaintBoxPaint
+        end
+      end
+      object pnlHeroBtnBurst: TPanel
+        Tag = 3
+        Left = 288
+        Top = 190
+        Width = 260
+        Height = 48
+        BevelOuter = bvNone
+        Color = 723209
+        DoubleBuffered = True
+        ParentBackground = False
+        ParentDoubleBuffered = False
+        TabOrder = 3
+        object pbHeroBtnBurst: TPaintBox
+          Tag = 3
+          Left = 0
+          Top = 0
+          Width = 260
+          Height = 48
+          Align = alClient
+          Cursor = crHandPoint
+          OnMouseDown = CardPaintBoxMouseDown
+          OnMouseEnter = CardPaintBoxMouseEnter
+          OnMouseLeave = CardPaintBoxMouseLeave
+          OnMouseMove = CardPaintBoxMouseMove
+          OnPaint = CardPaintBoxPaint
+        end
+      end
     end
     object pnlPlaygroundCard: TPanel
       Left = 18
@@ -92,7 +204,9 @@ object FormDemo: TFormDemo
       BevelKind = bkFlat
       BevelOuter = bvNone
       Color = clWhite
+      DoubleBuffered = True
       ParentBackground = False
+      ParentDoubleBuffered = False
       TabOrder = 1
       object lbPlaygroundTitle: TLabel
         Left = 18
@@ -121,6 +235,183 @@ object FormDemo: TFormDemo
         Font.Style = [fsBold]
         ParentFont = False
       end
+      object pnlPlayShake: TPanel
+        Tag = 4
+        Left = 18
+        Top = 42
+        Width = 126
+        Height = 56
+        BevelOuter = bvNone
+        Color = clWhite
+        DoubleBuffered = True
+        ParentBackground = False
+        ParentDoubleBuffered = False
+        TabOrder = 0
+        object pbPlayShake: TPaintBox
+          Tag = 4
+          Left = 0
+          Top = 0
+          Width = 126
+          Height = 56
+          Align = alClient
+          Cursor = crHandPoint
+          OnMouseDown = CardPaintBoxMouseDown
+          OnMouseEnter = CardPaintBoxMouseEnter
+          OnMouseLeave = CardPaintBoxMouseLeave
+          OnMouseMove = CardPaintBoxMouseMove
+          OnPaint = CardPaintBoxPaint
+        end
+      end
+      object pnlPlayPulse: TPanel
+        Tag = 5
+        Left = 152
+        Top = 42
+        Width = 126
+        Height = 56
+        BevelOuter = bvNone
+        Color = clWhite
+        DoubleBuffered = True
+        ParentBackground = False
+        ParentDoubleBuffered = False
+        TabOrder = 1
+        object pbPlayPulse: TPaintBox
+          Tag = 5
+          Left = 0
+          Top = 0
+          Width = 126
+          Height = 56
+          Align = alClient
+          Cursor = crHandPoint
+          OnMouseDown = CardPaintBoxMouseDown
+          OnMouseEnter = CardPaintBoxMouseEnter
+          OnMouseLeave = CardPaintBoxMouseLeave
+          OnMouseMove = CardPaintBoxMouseMove
+          OnPaint = CardPaintBoxPaint
+        end
+      end
+      object pnlPlayBounce: TPanel
+        Tag = 6
+        Left = 286
+        Top = 42
+        Width = 126
+        Height = 56
+        BevelOuter = bvNone
+        Color = clWhite
+        DoubleBuffered = True
+        ParentBackground = False
+        ParentDoubleBuffered = False
+        TabOrder = 2
+        object pbPlayBounce: TPaintBox
+          Tag = 6
+          Left = 0
+          Top = 0
+          Width = 126
+          Height = 56
+          Align = alClient
+          Cursor = crHandPoint
+          OnMouseDown = CardPaintBoxMouseDown
+          OnMouseEnter = CardPaintBoxMouseEnter
+          OnMouseLeave = CardPaintBoxMouseLeave
+          OnMouseMove = CardPaintBoxMouseMove
+          OnPaint = CardPaintBoxPaint
+        end
+      end
+      object pnlPlayLift: TPanel
+        Tag = 7
+        Left = 420
+        Top = 42
+        Width = 126
+        Height = 56
+        BevelOuter = bvNone
+        Color = clWhite
+        DoubleBuffered = True
+        ParentBackground = False
+        ParentDoubleBuffered = False
+        TabOrder = 3
+        object pbPlayLift: TPaintBox
+          Tag = 7
+          Left = 0
+          Top = 0
+          Width = 126
+          Height = 56
+          Align = alClient
+          Cursor = crHandPoint
+          OnMouseDown = CardPaintBoxMouseDown
+          OnMouseEnter = CardPaintBoxMouseEnter
+          OnMouseLeave = CardPaintBoxMouseLeave
+          OnMouseMove = CardPaintBoxMouseMove
+          OnPaint = CardPaintBoxPaint
+        end
+      end
+      object btnTab1: TButton
+        Tag = 0
+        Left = 18
+        Top = 108
+        Width = 170
+        Height = 26
+        Caption = 'Aba 1 '#8226' Vis'#227'o Geral'
+        TabOrder = 4
+        OnClick = HandleTabButtonClick
+      end
+      object btnTab2: TButton
+        Tag = 1
+        Left = 196
+        Top = 108
+        Width = 170
+        Height = 26
+        Caption = 'Aba 2 '#8226' F'#237'sica Spring'
+        TabOrder = 5
+        OnClick = HandleTabButtonClick
+      end
+      object btnTab3: TButton
+        Tag = 2
+        Left = 374
+        Top = 108
+        Width = 170
+        Height = 26
+        Caption = 'Aba 3 '#8226' Zero Leaks'
+        TabOrder = 6
+        OnClick = HandleTabButtonClick
+      end
+      object pnlTabStage: TPanel
+        Left = 18
+        Top = 138
+        Width = 528
+        Height = 60
+        BevelOuter = bvNone
+        Color = clWhite
+        DoubleBuffered = True
+        ParentBackground = False
+        ParentDoubleBuffered = False
+        TabOrder = 7
+        object pnlTabContent: TPanel
+          Tag = 8
+          Left = 0
+          Top = 0
+          Width = 528
+          Height = 58
+          BevelOuter = bvNone
+          Color = clWhite
+          DoubleBuffered = True
+          ParentBackground = False
+          ParentDoubleBuffered = False
+          TabOrder = 0
+          object pbTabContent: TPaintBox
+            Tag = 8
+            Left = 0
+            Top = 0
+            Width = 528
+            Height = 58
+            Align = alClient
+            Cursor = crHandPoint
+            OnMouseDown = CardPaintBoxMouseDown
+            OnMouseEnter = CardPaintBoxMouseEnter
+            OnMouseLeave = CardPaintBoxMouseLeave
+            OnMouseMove = CardPaintBoxMouseMove
+            OnPaint = CardPaintBoxPaint
+          end
+        end
+      end
     end
     object pnlRaceCard: TPanel
       Left = 18
@@ -130,7 +421,9 @@ object FormDemo: TFormDemo
       BevelKind = bkFlat
       BevelOuter = bvNone
       Color = clWhite
+      DoubleBuffered = True
       ParentBackground = False
+      ParentDoubleBuffered = False
       TabOrder = 2
       object lbRaceTitle: TLabel
         Left = 18
@@ -144,6 +437,15 @@ object FormDemo: TFormDemo
         Font.Name = 'Google Sans'
         Font.Style = [fsBold]
         ParentFont = False
+      end
+      object pbCurveRace: TPaintBox
+        Left = 18
+        Top = 38
+        Width = 528
+        Height = 206
+        Cursor = crHandPoint
+        OnMouseDown = pbCurveRaceMouseDown
+        OnPaint = pbCurveRacePaint
       end
     end
   end
@@ -436,5 +738,17 @@ object FormDemo: TFormDemo
         OnClick = btnStopAllClick
       end
     end
+  end
+  object FluiMotion1: TFluiMotion
+    BorderBeamColorStart = 13940230
+    BorderBeamColorEnd = 15547004
+    Left = 396
+    Top = 24
+  end
+  object tmrBeam: TTimer
+    Interval = 16
+    OnTimer = tmrBeamTimer
+    Left = 352
+    Top = 24
   end
 end
