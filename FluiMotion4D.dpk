@@ -39,6 +39,7 @@ contains
   FluiMotion.Engine in 'src\FluiMotion.Engine.pas',
   FluiMotion.Builder in 'src\FluiMotion.Builder.pas',
   FluiMotion.Helper in 'src\FluiMotion.Helper.pas',
+  FluiMotion.Controls in 'src\FluiMotion.Controls.pas',
   FluiMotion4D in 'src\FluiMotion4D.pas';
 
 end.

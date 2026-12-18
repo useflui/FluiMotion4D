@@ -15,7 +15,8 @@ uses
   FluiMotion.GDI,
   FluiMotion.Engine,
   FluiMotion.Builder,
-  FluiMotion.Helper;
+  FluiMotion.Helper,
+  FluiMotion.Controls;
 
 type
   TFluiMotion = class(TComponent)
@@ -317,7 +318,12 @@ end;
 
 procedure Register;
 begin
-  RegisterComponents('FLUI', [TFluiMotion]);
+  RegisterComponents('FLUI', [
+    TFluiMotion,
+    TFluiMotionCard,
+    TFluiMotionButton,
+    TFluiMotionEffect
+  ]);
 end;
 
 end.

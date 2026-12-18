@@ -28,7 +28,12 @@
 
 ## 🌟 Destaques e Arquitetura Multi-Unit
 
-O **FluiMotion4D** combina uma engine central de 60fps com renderizadores vetoriais GDI+ reutilizáveis e uma API fluente moderna em **6 units organizadas** dentro de `src/`:
+O **FluiMotion4D** combina uma engine central de 60fps com **4 componentes registrados na paleta `FLUI` (100% configuráveis pelo Object Inspector, sem precisar escrever código)** e uma API fluente opcional em **7 units organizadas** dentro de `src/`:
+
+- 🧩 **`src\FluiMotion.Controls.pas` (Componentes Visuais & Extender — Zero Código):**
+  - **`TFluiMotionCard`:** Card/container real (`csAcceptsControls`) com prévia em Design-Time e propriedades diretas no Object Inspector para `BorderBeam` (`Enabled`, `Trigger`, `DualBeam`, `ColorStart`, `ColorEnd`, `Width`, `Length`, `DurationMs`, `GlowAlpha`), `HoverEffect`, `ClickEffect`, `SpotlightEnabled`, `ShimmerOnHover`/`ShimmerOnClick`, `RippleEnabled`, `SpringPreset` e cabeçalho opcional (`ShowHeader`, `Title`, `Subtitle`, `BadgeText`).
+  - **`TFluiMotionButton`:** Botão GDI+ moderno com `Ripple + Shimmer`, `Spotlight`, `BorderBeam` contínuo/hover/burst, `HoverEffect`, `ClickEffect` e acessibilidade de teclado configuráveis exclusivamente nas props.
+  - **`TFluiMotionEffect`:** Componente não-visual que se acopla a **qualquer controle VCL nativo** (`TButton`, `TPanel`, `TEdit`, etc.) via propriedade `Target` no Object Inspector, adicionando `HoverEffect` (`heLift`, `hePulse`) e `ClickEffect` (`ceShake`, `cePressBounce`, `cePulse`) sem uma única linha de código.
 
 - 📐 **`src\FluiMotion.Types.pas`:**
   - **31 Curvas de Easing (`TFluiEase` + `TFluiEaseEvaluator`):** `feLinear`, `Quad`, `Cubic`, `Quart`, `Quint`, `Sine`, `Expo`, `Circ`, `Back`, `Elastic` e `Bounce` (In, Out e InOut).
@@ -52,7 +57,7 @@ O **FluiMotion4D** combina uma engine central de 60fps com renderizadores vetori
 3. No painel **Project Manager**, clique com o botão direito em `FluiMotion4D.bpl`:
    - Selecione **Build** (ou `Shift + F9`).
    - Selecione **Install**.
-4. O componente **`TFluiMotion`** será registrado na paleta de componentes sob a categoria **FLUI**.
+4. Os componentes **`TFluiMotion`**, **`TFluiMotionCard`**, **`TFluiMotionButton`** e **`TFluiMotionEffect`** serão registrados na paleta de componentes sob a categoria **FLUI**.
 5. Adicione a pasta `src` ao **Library Path** do Delphi:
    - Acesse **Tools > Options > Language > Delphi > Library**.
    - Em **Selected Platform** (Win32 / Win64), adicione `...\FluiMotion4D\src` ao campo **Library Path**.

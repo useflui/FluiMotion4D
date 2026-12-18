@@ -87,6 +87,7 @@
         <DCCReference Include="src\FluiMotion.Engine.pas"/>
         <DCCReference Include="src\FluiMotion.Builder.pas"/>
         <DCCReference Include="src\FluiMotion.Helper.pas"/>
+        <DCCReference Include="src\FluiMotion.Controls.pas"/>
         <DCCReference Include="src\FluiMotion4D.pas"/>
         <BuildConfiguration Include="Debug">
             <Key>Cfg_2</Key>
